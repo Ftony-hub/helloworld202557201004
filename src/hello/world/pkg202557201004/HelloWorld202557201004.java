@@ -15,6 +15,7 @@ public class HelloWorld202557201004 {
      */
     public static void main(String[] args) {
         // TODO code application logic here
+        System.out.print("hello world 202557201004");
     }
     
 }
